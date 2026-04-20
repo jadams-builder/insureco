@@ -14,6 +14,7 @@ import {
   Security,
   Car,
   Home as HomeIcon,
+  Building,
   CheckmarkFilled,
   ArrowRight,
 } from '@carbon/icons-react';
@@ -203,6 +204,47 @@ export default function LandingPage() {
         </Grid>
       </section>
 
+      {/* Business Insurance Section */}
+      <section id="business-insurance" className="product-section business-insurance-section">
+        <Grid>
+          <Column lg={8} md={4} sm={4}>
+            <div className="product-content">
+              <div className="product-icon">
+                <Building size={64} />
+              </div>
+              <Heading className="product-heading">Business Insurance</Heading>
+              <p className="product-description">
+                Safeguard your business with tailored commercial insurance solutions. From small
+                startups to growing enterprises, our coverage protects your assets, employees, and
+                operations so you can focus on what you do best.
+              </p>
+              <ul className="product-features">
+                <li><CheckmarkFilled size={20} /> General liability coverage</li>
+                <li><CheckmarkFilled size={20} /> Commercial property protection</li>
+                <li><CheckmarkFilled size={20} /> Workers' compensation</li>
+                <li><CheckmarkFilled size={20} /> Business interruption coverage</li>
+              </ul>
+              <Button
+                kind="tertiary"
+                onClick={() => navigate('/signup')}
+                renderIcon={ArrowRight}
+              >
+                Learn More
+              </Button>
+            </div>
+          </Column>
+          <Column lg={8} md={4} sm={4}>
+            <div className="product-image">
+              <img
+                src="https://images.pexels.com/photos/325229/pexels-photo-325229.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Modern office building representing comprehensive business insurance protection"
+                loading="lazy"
+              />
+            </div>
+          </Column>
+        </Grid>
+      </section>
+
       {/* Testimonials Section */}
       <section className="testimonials-section">
         <Grid>
@@ -266,6 +308,7 @@ export default function LandingPage() {
               <ul className="footer-links">
                 <li><a href="#car-insurance">Car Insurance</a></li>
                 <li><a href="#home-insurance">Home Insurance</a></li>
+                <li><a href="#business-insurance">Business Insurance</a></li>
                 <li><button onClick={() => navigate('/signup')} className="footer-link-button">Bundle & Save</button></li>
               </ul>
             </div>
