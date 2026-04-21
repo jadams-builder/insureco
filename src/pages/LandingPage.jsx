@@ -219,7 +219,7 @@ export default function LandingPage() {
                 operations so you can focus on what you do best.
               </p>
               <ul className="product-features">
-                <li><CheckmarkFilled size={20} /> General liability coverage</li>
+                <li><CheckmarkFilled size={20} /> General protection coverage</li>
                 <li><CheckmarkFilled size={20} /> Commercial property protection</li>
                 <li><CheckmarkFilled size={20} /> Workers' compensation</li>
                 <li><CheckmarkFilled size={20} /> Business interruption coverage</li>
