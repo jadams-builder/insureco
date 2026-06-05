@@ -60,6 +60,15 @@ export const Sizes = () => (
         </AccordionItem>
       </Accordion>
     </div>
+
+    <div>
+      <h3>Extra Large</h3>
+      <Accordion className="cds--accordion--xl">
+        <AccordionItem title="Extra large accordion item">
+          <p>Content for extra large accordion</p>
+        </AccordionItem>
+      </Accordion>
+    </div>
   </div>
 );
 

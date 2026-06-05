@@ -490,6 +490,31 @@
   }
 }
 
+// Extra Large (XL) accordion variant — custom size beyond Carbon's built-in sm/md/lg
+.cds--accordion--xl {
+  .cds--accordion__heading {
+    min-height: 4rem;
+    padding: 0 var(--spacing-05);
+  }
+
+  .cds--accordion__title {
+    font-size: var(--heading-h4-size);
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--heading-h4-line-height);
+    padding: 1rem 0;
+  }
+
+  .cds--accordion__content {
+    font-size: 1rem;
+    padding: var(--spacing-05) var(--spacing-05) var(--spacing-07);
+  }
+
+  .cds--accordion__arrow {
+    width: 20px;
+    height: 20px;
+  }
+}
+
 // ============================================
 // Tooltips & Popovers
 // ============================================
