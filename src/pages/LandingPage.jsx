@@ -14,6 +14,7 @@ import {
   Security,
   Car,
   Home as HomeIcon,
+  Favorite,
   CheckmarkFilled,
   ArrowRight,
 } from '@carbon/icons-react';
@@ -203,6 +204,47 @@ export default function LandingPage() {
         </Grid>
       </section>
 
+      {/* Pet Insurance Section */}
+      <section id="pet-insurance" className="product-section pet-insurance-section">
+        <Grid>
+          <Column lg={8} md={4} sm={4}>
+            <div className="product-content">
+              <div className="product-icon">
+                <Favorite size={64} />
+              </div>
+              <Heading className="product-heading">Pet Insurance</Heading>
+              <p className="product-description">
+                Give your furry family members the care they deserve. Our pet insurance plans
+                cover veterinary visits, surgeries, medications, and more — so you can focus
+                on their recovery, not the bills.
+              </p>
+              <ul className="product-features">
+                <li><CheckmarkFilled size={20} /> Accident &amp; illness coverage</li>
+                <li><CheckmarkFilled size={20} /> Routine wellness care</li>
+                <li><CheckmarkFilled size={20} /> Emergency vet visits</li>
+                <li><CheckmarkFilled size={20} /> Prescription medications</li>
+              </ul>
+              <Button
+                kind="tertiary"
+                onClick={() => navigate('/signup')}
+                renderIcon={ArrowRight}
+              >
+                Learn More
+              </Button>
+            </div>
+          </Column>
+          <Column lg={8} md={4} sm={4}>
+            <div className="product-image">
+              <img
+                src="https://images.pexels.com/photos/1108099/pexels-photo-1108099.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Happy golden retriever dog representing comprehensive pet insurance coverage"
+                loading="lazy"
+              />
+            </div>
+          </Column>
+        </Grid>
+      </section>
+
       {/* Testimonials Section */}
       <section className="testimonials-section">
         <Grid>
@@ -266,6 +308,7 @@ export default function LandingPage() {
               <ul className="footer-links">
                 <li><a href="#car-insurance">Car Insurance</a></li>
                 <li><a href="#home-insurance">Home Insurance</a></li>
+                <li><a href="#pet-insurance">Pet Insurance</a></li>
                 <li><button onClick={() => navigate('/signup')} className="footer-link-button">Bundle & Save</button></li>
               </ul>
             </div>
